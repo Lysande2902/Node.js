@@ -1,0 +1,29 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Math Jhon",
+      "edad": 25
+    },
+    {
+      "id": 2,
+      "nombre": "Jane Doe Actualizada",
+      "edad": 31
+    },
+    {
+      "id": 3,
+      "nombre": "Peter Jones",
+      "edad": 42
+    },
+    {
+      "id": 4,
+      "nombre": "Mary Smith",
+      "edad": 28
+    },
+    {
+      "nombre": "Tyler",
+      "edad": 50,
+      "id": 6
+    }
+  ]
+}

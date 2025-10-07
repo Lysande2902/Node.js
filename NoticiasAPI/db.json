@@ -1,0 +1,149 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "nombre": "Administrador"
+    },
+    {
+      "id": 2,
+      "nombre": "Contribuidor"
+    },
+    {
+      "id": 3,
+      "nombre": "Lector"
+    }
+  ],
+  "states": [
+    {
+      "id": 1,
+      "nombre": "Yucatán",
+      "abreviacion": "YUC",
+      "activo": true,
+      "UserAlta": "System",
+      "FechaAlta": "2023-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Jalisco",
+      "abreviacion": "JAL",
+      "activo": true,
+      "UserAlta": "System",
+      "FechaAlta": "2023-01-01T10:00:00Z"
+    },
+    {
+      "id": 3,
+      "nombre": "Nuevo León",
+      "abreviacion": "NL",
+      "activo": true,
+      "UserAlta": "System",
+      "FechaAlta": "2023-01-01T10:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "nombre": "Deportes",
+      "descripcion": "Noticias sobre eventos deportivos nacionales e internacionales.",
+      "activo": true,
+      "UserAlta": "AdminUser",
+      "FechaAlta": "2023-05-10T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Tecnología",
+      "descripcion": "Lo último en gadgets, software y tendencias del mundo digital.",
+      "activo": true,
+      "UserAlta": "AdminUser",
+      "FechaAlta": "2023-05-10T14:32:00Z"
+    },
+    {
+      "id": 3,
+      "nombre": "Política",
+      "descripcion": "Cobertura de la escena política en México.",
+      "activo": true,
+      "UserAlta": "AdminUser",
+      "FechaAlta": "2023-05-10T14:33:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 101,
+      "profile_id": 1,
+      "nombres": "Ana",
+      "apellidos": "García Pérez",
+      "nick": "AnaAdmin",
+      "correo": "ana.garcia@email.com",
+      "contraseña": "hash_de_contraseña_segura_1",
+      "activo": true,
+      "UserAlta": "System",
+      "FechaAlta": "2023-02-15T09:00:00Z"
+    },
+    {
+      "id": 102,
+      "profile_id": 2,
+      "nombres": "Carlos",
+      "apellidos": "Sanchez Solis",
+      "nick": "CSolis",
+      "correo": "carlos.s@email.com",
+      "contraseña": "hash_de_contraseña_segura_2",
+      "activo": true,
+      "UserAlta": "AnaAdmin",
+      "FechaAlta": "2023-03-20T11:20:00Z"
+    },
+    {
+      "id": 103,
+      "profile_id": 2,
+      "nombres": "Beatriz",
+      "apellidos": "Mendoza Lima",
+      "nick": "BeaMendoza",
+      "correo": "beatriz.m@email.com",
+      "contraseña": "hash_de_contraseña_segura_3",
+      "activo": false,
+      "UserAlta": "AnaAdmin",
+      "FechaAlta": "2023-04-01T18:00:00Z",
+      "UserBaja": "AnaAdmin",
+      "FechaBaja": "2024-01-10T12:00:00Z"
+    }
+  ],
+  "news": [
+    {
+      "id": 1001,
+      "categoria_id": 1,
+      "estado_id": 2,
+      "usuario_id": 102,
+      "titulo": "Las Chivas ganan el clásico tapatío",
+      "fecha_publicacion": "2024-04-15",
+      "descripcion": "En un partido emocionante, el equipo de Guadalajara se impuso 2-1 contra el Atlas en el Estadio Jalisco.",
+      "image": "base64_string_de_la_imagen_1",
+      "aprobado": true,
+      "UserAlta": "CSolis",
+      "FechaAlta": "2024-04-15T22:00:00Z"
+    },
+    {
+      "id": 1002,
+      "categoria_id": 2,
+      "estado_id": 3,
+      "usuario_id": 103,
+      "titulo": "Nueva startup de IA se lanza en Monterrey",
+      "fecha_publicacion": "2024-05-01",
+      "descripcion": "La empresa 'Inteligencia Regia' promete revolucionar el análisis de datos para la industria manufacturera.",
+      "image": "base64_string_de_la_imagen_2",
+      "aprobado": false,
+      "UserAlta": "BeaMendoza",
+      "FechaAlta": "2024-05-01T10:00:00Z"
+    },
+    {
+      "id": 1003,
+      "categoria_id": 3,
+      "estado_id": 1,
+      "usuario_id": 102,
+      "titulo": "Anuncian inversión para el puerto de Progreso en Yucatán",
+      "fecha_publicacion": "2024-06-10",
+      "descripcion": "El gobierno federal y estatal confirman una inversión millonaria para la ampliación y modernización del puerto.",
+      "image": "base64_string_de_la_imagen_3",
+      "aprobado": true,
+      "UserAlta": "CSolis",
+      "FechaAlta": "2024-06-10T13:45:00Z"
+    }
+  ]
+}

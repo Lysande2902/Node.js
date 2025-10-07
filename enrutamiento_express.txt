@@ -1,0 +1,36 @@
+# Enrutamiento en Express.js (Versión Sencilla)
+
+Imagina que tu aplicación web es una casa con muchas puertas. El "enrutamiento" es como el sistema de llaves y letreros que le dice a cada visitante qué puerta usar y qué encontrará detrás.
+
+En Express.js, tú defines qué pasa cuando alguien "toca" una puerta (hace una petición a una URL).
+
+- **URL:** La dirección que el usuario escribe en el navegador (ej: `www.miapi.com/usuarios`).
+- **Método HTTP:** La acción que el usuario quiere hacer (ver, crear, actualizar, borrar).
+
+Usas `express.Router()` para crear un "llavero" donde organizas todas tus rutas (tus puertas y llaves) de forma ordenada.
+
+---
+
+## Métodos HTTP (Las Acciones que Puedes Hacer)
+
+Los métodos HTTP son como las intenciones que tiene un visitante al llegar a una puerta.
+
+- **GET (VER):**
+  - **Qué hace:** Pide datos al servidor. Es la acción más común.
+  - **Ejemplo:** Cargar una página web, ver el perfil de un usuario, mostrar una lista de productos.
+
+- **POST (CREAR):**
+  - **Qué hace:** Envía datos nuevos al servidor para que los guarde.
+  - **Ejemplo:** Registrar un nuevo usuario, publicar un comentario, subir una foto.
+
+- **PUT (ACTUALIZAR/REEMPLAZAR):**
+  - **Qué hace:** Reemplaza un recurso que ya existe con información nueva. Tienes que enviar el recurso completo.
+  - **Ejemplo:** Editar un perfil de usuario y guardar todos los campos de nuevo.
+
+- **DELETE (BORRAR):**
+  - **Qué hace:** Le ordena al servidor que elimine algo.
+  - **Ejemplo:** Borrar una publicación, eliminar un usuario de la base de datos.
+
+- **PATCH (MODIFICAR UNA PARTE):**
+  - **Qué hace:** Actualiza solo una pequeña parte de un recurso, no todo. Es más eficiente que PUT si solo cambias una cosa.
+  - **Ejemplo:** Cambiar solo el nombre de usuario sin tener que enviar toda su información de perfil otra vez.

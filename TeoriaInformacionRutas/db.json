@@ -1,0 +1,24 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Juan Perez",
+      "email": "juan.perez@example.com"
+    },
+    {
+      "id": 2,
+      "nombre": "Ana Gomez",
+      "email": "ana.gomez@example.com"
+    },
+    {
+      "id": 3,
+      "nombre": "Luis Ramirez",
+      "email": "luis.ramirez@example.com"
+    },
+    {
+      "nombre": "Maria Lopez",
+      "email": "maria.lopez@example.com",
+      "id": 4
+    }
+  ]
+}
